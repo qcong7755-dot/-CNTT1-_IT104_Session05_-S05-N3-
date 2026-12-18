@@ -1,0 +1,21 @@
+/* Bài N3: lịch thi đấu ngày hội thể thao khu phố Cầu Tre */
+
+h1,
+h2 {
+    font-family: Tahoma, sans-serif;
+    color: #1b4f72;
+}
+
+/* Mốc giờ: mục cấp 1 của lịch */
+.schedule>li {
+    font-weight: 700;
+    color: #1b4f72;
+}
+
+/* Các trận: mục cấp 2 của lịch (đặt lại vì kế thừa từ mốc giờ) */
+.schedule>li>ul>li {
+    font-weight: 400;
+    color: #3d3d3d;
+}
+
+/* Bài N3: viết các quy tắc ở đây (xem đề). */
